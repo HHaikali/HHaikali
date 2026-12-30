@@ -12,6 +12,10 @@ My goal is to turn data into reliable, understandable solutions to real-world pr
 
 My master's research investigates how machine learning and Local Interpretable Model-agnostic Explanations (LIME) can support the identification and review of potentially fraudulent medical aid claims in Namibia. I am working on a practice pipeline using synthetic data while preparing for the research dataset.
 
+## Featured project
+
+**[Deep reinforcement learning: CartPole DQN](https://github.com/HHaikali/deep-reinforcement-learning-cartpole)** — Academic reinforcement learning project with PyTorch, Gymnasium and an interactive Streamlit training dashboard. Explore the source code, architecture, training methodology and documented limitations.
+
 ## Technical toolkit
 
 | Area | Tools and methods |
@@ -23,17 +27,16 @@ My master's research investigates how machine learning and Local Interpretable M
 | Explainability | LIME, interpretable model evaluation |
 | Deployment and collaboration | Streamlit, Docker, Git and GitHub |
 
-## Academic project portfolio
-
-I am preparing the following projects for publication here. Project repositories will be added as their code and documentation are reviewed.
+## Projects in preparation
 
 | Project | Focus |
 | --- | --- |
 | Medical aid fraud detection | Synthetic claims, imbalanced classification, benchmarking and explainability (ongoing research) |
-| Deep reinforcement learning | DQN for CartPole, training curves and model evaluation |
 | Data mining | Association rules, Apriori, FP-Growth and clustering |
 | Data analytics | Exploratory analysis, data preparation and visualisation |
 | LLM benchmarking | Comparing small language models across repeated experiments |
+
+I will add repositories as their source code and documentation are reviewed.
 
 ## Let's collaborate
 
